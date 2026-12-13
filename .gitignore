@@ -1,0 +1,27 @@
+# Build output
+*.iml
+.gradle/
+build/
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Secrets and signing: never commit
+secrets.properties
+**/google-services.json
+*.keystore
+*.jks
+*.p12
+.wearbro-secrets/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+__pycache__/
